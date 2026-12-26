@@ -21,7 +21,7 @@
 
 ### About
 
-7+ years building cloud solutions for enterprise clients — data pipelines, modern web
+9+ years building cloud solutions for enterprise clients — data pipelines, modern web
 applications, and cutting-edge agentic workflows. Working toward Specs-Driven Development
 across both open and closed-source models.
 
